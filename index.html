@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<style data-omelette-injected>html,body{background:transparent}</style><script data-omelette-injected>(()=>{var j=["https://claude.ai","https://preview.claude.ai","https://eap-omelette.claude.ai"];var x=true;var S=30000;var f=3000;document.addEventListener("DOMContentLoaded",()=>{const H=window.Babel;const G="om-src-id";if(H&&H.registerPlugin&&!(H.availablePlugins&&H.availablePlugins[G])){H.registerPlugin(G,({types:Y})=>({visitor:{JSXOpeningElement(U,Q){const J=U.node;if(J.name&&J.name.type==="JSXMemberExpression")return;for(let V=0;V<J.attributes.length;V++){const L=J.attributes[V];if(L.type==="JSXAttribute"&&L.name&&L.name.name==="data-om-id")return}const W=Q.file&&Q.file.opts&&Q.file.opts.filename||"?";const Z=J.loc&&J.loc.start;const z=`jsx:${W}:${J.start??0}:${Z?Z.line:0}:${Z?Z.column+1:0}`;J.attributes.push(Y.jsxAttribute(Y.jsxIdentifier("data-om-id"),Y.stringLiteral(z)))}}}))}const k="om-text-extract";let A=false;if(x&&H&&H.registerPlugin&&!(H.availablePlugins&&H.availablePlugins[k])){const Y=window.React;if(Y&&Y.useSyncExternalStore&&Y.createElement){A=true;const U={};const Q=new Set;let J=0;window.__omTextO=U;window.__omTextSet=(z)=>{for(const V in z){const L=z[V];if(L==null)delete U[V];else U[V]=L}J++;Q.forEach((V)=>V())};const W=(z)=>{Q.add(z);return()=>Q.delete(z)};const Z=()=>J;window.__OmT=function z(V){Y.useSyncExternalStore(W,Z,Z);return Y.createElement("span",{"data-om-text":V.i,className:"__om-t"},V.i in U?U[V.i]:V.children)};H.registerPlugin(k,({types:z})=>{const V={style:1,script:1,noscript:1,textarea:1,title:1,option:1,text:1,tspan:1,textPath:1};const L={placeholder:1,alt:1,title:1,label:1,"aria-label":1,"aria-description":1,"aria-placeholder":1};const _=($,C)=>z.logicalExpression("??",z.memberExpression(z.logicalExpression("||",z.memberExpression(z.identifier("window"),z.identifier("__omTextO")),z.objectExpression([])),z.stringLiteral($),true),C);const E=($)=>$.file&&$.file.opts&&$.file.opts.filename||"?";const B=($)=>$.file&&$.file.code||"";const b=($,C)=>{const X=(F)=>F&&F.start!=null&&F.end!=null&&(F.type==="StringLiteral"||F.type==="TemplateLiteral"&&F.expressions.length===0)?[F.start,F.end]:null;const N=X(C);if(N)return N;if(C&&C.type==="Identifier"){const F=$.scope.getBinding(C.name);if(F&&F.constant&&F.path.node.type==="VariableDeclarator"){return X(F.path.node.init)}}return null};const m=($,C,X)=>{const N=$.node;let F=false;const w=(K,q)=>{F=true;return z.jsxElement(z.jsxOpeningElement(z.jsxIdentifier("__OmT"),[z.jsxAttribute(z.jsxIdentifier("i"),z.stringLiteral(K))],false),z.jsxClosingElement(z.jsxIdentifier("__OmT")),[q],false)};const D=N.children.map((K)=>{if(K.type==="JSXText"){if(K.start==null||K.end==null)return K;const q=X.slice(K.start,K.end);const M=q.length-q.trimStart().length;const R=q.length-q.trimEnd().length;if(M+R>=q.length)return K;return w(`txt:${C}:${K.start+M}:${K.end-R}`,K)}if(K.type==="JSXExpressionContainer"){const q=b($,K.expression);if(q)return w(`str:${C}:${q[0]}:${q[1]}`,K)}return K});if(F)N.children=D};return{visitor:{JSXOpeningElement($,C){const X=$.node;const N=E(C);const F={};for(let w=0;w<X.attributes.length;w++){const D=X.attributes[w];if(D.type!=="JSXAttribute"||!D.name)continue;const K=D.name.name;if(!L[K])continue;if(!D.value||D.value.type!=="StringLiteral")continue;if(D.value.start==null||D.value.end==null)continue;const q=`txt:${N}:${D.value.start}:${D.value.end}`;F[K]=q;D.value=z.jsxExpressionContainer(_(q,z.stringLiteral(D.value.value)))}if(Object.keys(F).length){X.attributes.push(z.jsxAttribute(z.jsxIdentifier("data-om-text-attrs"),z.stringLiteral(JSON.stringify(F))))}},JSXElement($,C){const X=$.node.openingElement;const N=X&&X.name&&X.name.name;if(N==="__OmT")return;if(typeof N==="string"&&V[N])return;m($,E(C),B(C))},JSXFragment($,C){m($,E(C),B(C))}}}})}}const u=A?["transform-react-jsx-source",G,k]:["transform-react-jsx-source",G];document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach((Y,U)=>{const Q=Y.getAttribute("data-plugins")||"";const J=u.filter((W)=>Q.indexOf(W)<0);if(J.length){Y.setAttribute("data-plugins",Q?`${Q},${J.join(",")}`:J.join(","))}if(!Y.hasAttribute("data-filename")){Y.setAttribute("data-filename",Y.getAttribute("src")||`inline-${U}`)}})});var y=window.parent;if(y&&y!==window){const H=(Q,J)=>{try{y.postMessage({__omelette_log:true,type:Q,data:J},"*")}catch{}};["log","warn","error"].forEach((Q)=>{const J=console[Q];console[Q]=(...W)=>{const Z=W.map((z)=>{try{return typeof z==="object"?JSON.stringify(z):String(z)}catch{try{return String(z)}catch{return"[unstringifiable]"}}}).join(" ");H(Q,Z);J.apply(console,W)}});window.addEventListener("error",(Q)=>{const J=Q.target;if(J&&J!==window&&J.tagName){const W=J.src||J.href||"";H("resource_error",`${J.tagName} failed to load: ${W}`)}else{H("error",`${Q.message||"Unknown error"} at ${Q.filename||"?"}:${Q.lineno||0}:${Q.colno||0}`)}},true);window.addEventListener("unhandledrejection",(Q)=>{const J=Q.reason;const W=J instanceof Error?`${J.message} ${J.stack}`:String(J);H("error",`Unhandled rejection: ${W}`)});const G=()=>{try{y.postMessage({type:"omelette:height",height:document.documentElement.scrollHeight},"*")}catch{}};if(document.readyState==="complete")G();else window.addEventListener("load",G);if(window.ResizeObserver)new ResizeObserver(G).observe(document.documentElement);const k={};let A=0;window.claude={complete(Q){return new Promise((J,W)=>{if(!j.length){W(new Error("claude.complete: no parent origin"));return}const Z=`c${++A}`;const z=()=>setTimeout(()=>{delete k[Z];W(new Error(`claude.complete: no data for ${S/1000}s`))},S);const V=z();k[Z]={resolve:J,reject:W,text:"",t:V,arm:z};try{for(const L of j){y.postMessage({__om_api:true,id:Z,body:Q},L)}}catch(L){clearTimeout(V);delete k[Z];W(L)}})}};const u={};let Y=0;window.omelette={writeFile:(Q,J)=>new Promise((W,Z)=>{if(!j.length){W();return}const z=`f${++Y}`;const V=setTimeout(()=>{delete u[z];W()},f);u[z]={resolve:W,reject:Z,t:V};try{for(const L of j){y.postMessage({__om_file:true,id:z,op:"write",path:Q,content:J},L)}}catch{clearTimeout(V);delete u[z];W()}})};const U=(Q)=>{try{return JSON.stringify(Q)}catch{return JSON.stringify(String(Q))}};window.addEventListener("message",(Q)=>{if(j.indexOf(Q.origin)<0)return;if(Q.source!==y)return;const J=Q.data;if(!J)return;if(J.__om_file_r){const z=u[J.id];if(!z)return;clearTimeout(z.t);delete u[J.id];if(J.ok)z.resolve();else z.reject(new Error(J.error||"write failed"));return}if(J.__om_api_r){const z=k[J.id];if(!z)return;if(J.error!=null){clearTimeout(z.t);delete k[J.id];z.reject(new Error(J.error));return}if(J.chunk!=null){clearTimeout(z.t);z.t=z.arm();z.text+=J.chunk;return}if(J.done){clearTimeout(z.t);delete k[J.id];z.resolve(J.text!=null?J.text:z.text);return}return}if(!J.__om_eval)return;const W=J;const Z=(z)=>{Q.source.postMessage({...z,__om_eval_r:1,id:W.id},Q.origin)};try{const z=(0,eval)(W.code);if(z&&typeof z.then==="function"){z.then((V)=>Z({ok:1,v:U(V)}),(V)=>Z({ok:0,e:String(V)}))}else{Z({ok:1,v:U(z)})}}catch(z){Z({ok:0,e:String(z)})}})}})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stickoria Studio — AI Sticker Prompt Generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<template id="__bundler_thumbnail" data-bg-color="#0d0d0f">
+  <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+    <rect width="800" height="600" fill="#0d0d0f"/>
+    <text x="400" y="260" text-anchor="middle" font-family="serif" font-size="80" font-weight="bold" fill="#ff2d55">S</text>
+    <text x="400" y="340" text-anchor="middle" font-family="serif" font-size="36" fill="#fff" opacity="0.6">STICKORIA</text>
+    <circle cx="400" cy="300" r="140" fill="none" stroke="#ff2d55" stroke-width="3" opacity="0.4"/>
+  </svg>
+</template>
+
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --bg2: #161619;
+    --bg3: #1e1e24;
+    --border: rgba(255,255,255,0.08);
+    --red: #ff2d55;
+    --yellow: #ffd60a;
+    --cyan: #00e5ff;
+    --purple: #bf5af2;
+    --green: #30d158;
+    --white: #f5f5f7;
+    --gray: #8e8e93;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Space Grotesk', sans-serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* SUBTLE GRAIN OVERLAY via repeating pattern */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.04;
+    background-image: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(255,255,255,0.03) 2px,
+      rgba(255,255,255,0.03) 4px
+    );
+  }
+
+  /* === HEADER === */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+    background: rgba(13,13,15,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    text-decoration: none;
+  }
+  .logo-mark {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: var(--white);
+  }
+  .logo-mark span { color: var(--red); }
+  .logo-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-left: 4px;
+  }
+
+  .header-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--gray);
+  }
+  .header-badge .dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 8px var(--green);
+    animation: pulse-dot 2s infinite;
+  }
+  @keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:0.4} }
+
+  /* === HERO === */
+  .hero {
+    padding: 80px 40px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 16px;
+    border: 1px solid rgba(255,45,85,0.3);
+    border-radius: 100px;
+    background: rgba(255,45,85,0.08);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 24px;
+  }
+  .hero-eyebrow svg { flex-shrink: 0; }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(60px, 9vw, 120px);
+    line-height: 0.92;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+  }
+  .hero-title .line2 { color: var(--red); }
+  .hero-title .line3 {
+    -webkit-text-stroke: 1px rgba(255,255,255,0.3);
+    color: transparent;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--gray);
+    line-height: 1.6;
+    max-width: 520px;
+    margin-bottom: 40px;
+  }
+
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 48px;
+  }
+  .hero-tag {
+    padding: 5px 14px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  .hero-tag.red { background: rgba(255,45,85,0.15); color: var(--red); border: 1px solid rgba(255,45,85,0.3); }
+  .hero-tag.yellow { background: rgba(255,214,10,0.12); color: var(--yellow); border: 1px solid rgba(255,214,10,0.25); }
+  .hero-tag.cyan { background: rgba(0,229,255,0.1); color: var(--cyan); border: 1px solid rgba(0,229,255,0.2); }
+  .hero-tag.purple { background: rgba(191,90,242,0.1); color: var(--purple); border: 1px solid rgba(191,90,242,0.2); }
+
+  /* Decorative orb */
+  .hero-orb {
+    position: absolute;
+    right: -60px;
+    top: 0;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,45,85,0.15), rgba(191,90,242,0.08), transparent 70%);
+    pointer-events: none;
+    filter: blur(40px);
+  }
+
+  /* === MAIN LAYOUT === */
+  .app-layout {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* === GENERATOR FORM === */
+  .generator {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .section-label .num {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--red);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700; color: #fff;
+    flex-shrink: 0;
+  }
+  .section-label .label-text {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gray);
+  }
+
+  .card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+  .card:hover { border-color: rgba(255,255,255,0.15); }
+
+  /* CHIP SELECTORS */
+  .chip-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 100px;
+    border: 1px solid var(--border);
+    background: var(--bg3);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gray);
+    cursor: pointer;
+    transition: all 0.15s;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .chip:hover {
+    border-color: rgba(255,255,255,0.2);
+    color: var(--white);
+    transform: translateY(-1px);
+  }
+  .chip.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(255,45,85,0.35);
+  }
+  .chip.active.yellow-chip { background: var(--yellow); border-color: var(--yellow); color: #000; box-shadow: 0 4px 16px rgba(255,214,10,0.35); }
+  .chip.active.cyan-chip { background: var(--cyan); border-color: var(--cyan); color: #000; box-shadow: 0 4px 16px rgba(0,229,255,0.3); }
+  .chip.active.purple-chip { background: var(--purple); border-color: var(--purple); color: #fff; box-shadow: 0 4px 16px rgba(191,90,242,0.35); }
+  .chip.active.green-chip { background: var(--green); border-color: var(--green); color: #000; box-shadow: 0 4px 16px rgba(48,209,88,0.35); }
+
+  .chip-emoji { font-size: 15px; }
+
+  /* COLOR SWATCHES */
+  .color-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 8px;
+  }
+  .color-swatch {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.15s;
+    position: relative;
+  }
+  .color-swatch:hover { transform: scale(1.15); }
+  .color-swatch.active {
+    border-color: var(--white);
+    box-shadow: 0 0 0 3px var(--bg2);
+    transform: scale(1.15);
+  }
+  .color-swatch::after {
+    content: '✓';
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: #fff;
+    opacity: 0;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+  }
+  .color-swatch.active::after { opacity: 1; }
+
+  /* RANGE SLIDER */
+  .slider-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 4px;
+  }
+  .slider-row input[type=range] {
+    flex: 1;
+    -webkit-appearance: none;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--bg3);
+    outline: none;
+    cursor: pointer;
+  }
+  .slider-row input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--red);
+    border: 2px solid var(--bg2);
+    box-shadow: 0 2px 8px rgba(255,45,85,0.5);
+    cursor: pointer;
+  }
+  .slider-val {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--red);
+    min-width: 32px;
+    text-align: right;
+  }
+  .slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--gray);
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+  }
+
+  /* CUSTOM TEXT INPUT */
+  .custom-input {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    resize: none;
+  }
+  .custom-input::placeholder { color: rgba(142,142,147,0.5); }
+  .custom-input:focus { border-color: rgba(255,45,85,0.4); }
+
+  /* === OUTPUT PANEL === */
+  .output-panel {
+    position: sticky;
+    top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .output-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .output-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  .output-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gray);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .output-title .badge {
+    padding: 2px 8px;
+    border-radius: 100px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .badge-mj { background: rgba(0,229,255,0.15); color: var(--cyan); border: 1px solid rgba(0,229,255,0.2); }
+  .badge-sd { background: rgba(255,214,10,0.12); color: var(--yellow); border: 1px solid rgba(255,214,10,0.2); }
+
+  .platform-tabs {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: var(--bg3);
+    border-radius: 8px;
+  }
+  .platform-tab {
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: var(--gray);
+    border: none;
+    background: none;
+  }
+  .platform-tab.active {
+    background: var(--bg2);
+    color: var(--white);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.4);
+  }
+
+  .prompt-box {
+    padding: 20px;
+    min-height: 160px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.7;
+    color: rgba(245,245,247,0.85);
+    user-select: all;
+    position: relative;
+  }
+  .prompt-box .empty-state {
+    color: var(--gray);
+    font-style: italic;
+    font-family: var(--font-body);
+  }
+
+  /* Syntax highlighting */
+  .prompt-box .tok-subject { color: var(--white); }
+  .prompt-box .tok-style { color: var(--cyan); }
+  .prompt-box .tok-quality { color: var(--yellow); }
+  .prompt-box .tok-tech { color: var(--purple); }
+  .prompt-box .tok-neg { color: var(--red); }
+  .prompt-box .tok-param { color: var(--green); }
+
+  .output-actions {
+    display: flex;
+    gap: 8px;
+    padding: 16px 20px;
+    border-top: 1px solid var(--border);
+  }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+    border: none;
+    letter-spacing: 0.5px;
+  }
+  .btn-primary {
+    background: var(--red);
+    color: #fff;
+    flex: 1;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(255,45,85,0.3);
+  }
+  .btn-primary:hover { background: #ff1a40; box-shadow: 0 6px 24px rgba(255,45,85,0.45); transform: translateY(-1px); }
+  .btn-primary:active { transform: translateY(0); }
+
+  .btn-secondary {
+    background: var(--bg3);
+    color: var(--white);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); }
+
+  .btn svg { flex-shrink: 0; }
+
+  /* === GENERATE BUTTON BIG === */
+  .generate-section {
+    margin-top: 4px;
+  }
+  .btn-generate {
+    width: 100%;
+    padding: 18px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--red) 0%, #c0392b 50%, #8e44ad 100%);
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.2s;
+    box-shadow: 0 8px 32px rgba(255,45,85,0.35);
+  }
+  .btn-generate::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .btn-generate:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255,45,85,0.5); }
+  .btn-generate:hover::before { opacity: 1; }
+  .btn-generate:active { transform: translateY(0); }
+
+  /* === INSPIRATION GALLERY === */
+  .inspo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .inspo-item {
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 0.5;
+    background: var(--bg3);
+    position: relative;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    transition: all 0.2s;
+  }
+  .inspo-item:hover { transform: scale(1.03); border-color: rgba(255,255,255,0.2); }
+
+  /* SVG Sticker Placeholders */
+  .inspo-item svg { width: 100%; height: 100%; }
+
+  .inspo-label {
+    position: absolute;
+    bottom: 6px;
+    left: 6px; right: 6px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  /* TIPS CARD */
+  .tips-card {
+    background: linear-gradient(135deg, rgba(191,90,242,0.1) 0%, rgba(0,229,255,0.05) 100%);
+    border: 1px solid rgba(191,90,242,0.2);
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .tips-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-bottom: 12px;
+  }
+  .tips-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .tips-list li {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.5;
+    display: flex;
+    gap: 8px;
+  }
+  .tips-list li::before {
+    content: '→';
+    color: var(--purple);
+    flex-shrink: 0;
+  }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: var(--green);
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 14px;
+    z-index: 9999;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }
+  .hero { animation: fadeUp 0.6s ease both; }
+  .card { animation: fadeUp 0.6s ease both; }
+  .card:nth-child(1) { animation-delay: 0.05s; }
+  .card:nth-child(2) { animation-delay: 0.1s; }
+  .card:nth-child(3) { animation-delay: 0.15s; }
+  .card:nth-child(4) { animation-delay: 0.2s; }
+  .card:nth-child(5) { animation-delay: 0.25s; }
+  .card:nth-child(6) { animation-delay: 0.3s; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .app-layout { grid-template-columns: 1fr; }
+    .output-panel { position: static; }
+    header { padding: 14px 20px; }
+    .hero { padding: 48px 20px 40px; }
+    .app-layout { padding: 0 20px 60px; }
+    .hero-orb { display: none; }
+    .color-grid { grid-template-columns: repeat(6, 1fr); }
+  }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 4px 0;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="logo" href="#">
+    <span class="logo-mark">STICKORIA<span>.</span></span>
+    <span class="logo-tag">Studio</span>
+  </a>
+  <div class="header-badge">
+    <span class="dot"></span>
+    AI PROMPT GENERATOR
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-eyebrow">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+      <path d="M7 1L8.5 5.5H13L9.5 8L11 12.5L7 10L3 12.5L4.5 8L1 5.5H5.5L7 1Z" fill="#ff2d55"/>
+    </svg>
+    STICKER 3D · AI POWERED
+  </div>
+  <h1 class="hero-title">
+    BIKIN<br>
+    <span class="line2">PROMPT</span><br>
+    <span class="line3">STIKER 3D</span>
+  </h1>
+  <p class="hero-sub">
+    Generate prompt siap pakai untuk Midjourney & Stable Diffusion. 
+    Buat stiker 3D kamu dengan tema apapun — dari anime sampai alam Indonesia.
+  </p>
+  <div class="hero-tags">
+    <span class="hero-tag red">🎌 Anime &amp; Karakter</span>
+    <span class="hero-tag yellow">🌋 Alam Indonesia</span>
+    <span class="hero-tag cyan">✨ Holographic</span>
+    <span class="hero-tag purple">🫧 Puffy 3D</span>
+  </div>
+</section>
+
+<!-- MAIN APP -->
+<div class="app-layout">
+
+  <!-- GENERATOR FORM -->
+  <div class="generator">
+
+    <!-- TEMA -->
+    <div class="card" id="card-tema">
+      <div class="section-label">
+        <span class="num">1</span>
+        <span class="label-text">Pilih Tema</span>
+      </div>
+      <div class="chip-grid" id="chips-tema">
+        <div class="chip active" data-val="anime character" data-color="red"><span class="chip-emoji">🎌</span>Anime</div>
+        <div class="chip" data-val="Indonesian landscape, tropical volcano" data-color="yellow"><span class="chip-emoji">🌋</span>Alam Indonesia</div>
+        <div class="chip" data-val="kawaii cute food" data-color="cyan"><span class="chip-emoji">🍣</span>Kawaii Food</div>
+        <div class="chip" data-val="fantasy dragon creature" data-color="purple"><span class="chip-emoji">🐉</span>Fantasy</div>
+        <div class="chip" data-val="streetwear urban culture" data-color="red"><span class="chip-emoji">🛹</span>Streetwear</div>
+        <div class="chip" data-val="space galaxy astronaut" data-color="cyan"><span class="chip-emoji">🚀</span>Luar Angkasa</div>
+        <div class="chip" data-val="tropical plants flowers" data-color="green"><span class="chip-emoji">🌺</span>Flora Tropis</div>
+        <div class="chip" data-val="retro gaming pixel art" data-color="yellow"><span class="chip-emoji">🎮</span>Retro Gaming</div>
+        <div class="chip" data-val="cute animal portrait" data-color="purple"><span class="chip-emoji">🐼</span>Hewan Lucu</div>
+        <div class="chip" data-val="Indonesian batik pattern" data-color="red"><span class="chip-emoji">🏮</span>Batik Modern</div>
+        <div class="chip" data-val="sport athlete action" data-color="cyan"><span class="chip-emoji">⚽</span>Sport</div>
+        <div class="chip" data-val="abstract geometric art" data-color="yellow"><span class="chip-emoji">◈</span>Abstract</div>
+      </div>
+    </div>
+
+    <!-- GAYA 3D -->
+    <div class="card" id="card-gaya">
+      <div class="section-label">
+        <span class="num">2</span>
+        <span class="label-text">Gaya 3D</span>
+      </div>
+      <div class="chip-grid" id="chips-gaya">
+        <div class="chip active" data-val="puffy inflated vinyl sticker, soft rounded edges" data-color="red">🫧 Puffy / Inflated</div>
+        <div class="chip" data-val="glossy shiny plastic 3D sticker" data-color="cyan">✨ Glossy Plastik</div>
+        <div class="chip" data-val="holographic iridescent foil sticker" data-color="purple">🌈 Holographic</div>
+        <div class="chip" data-val="chrome metallic mirror finish" data-color="yellow">🪩 Chrome Metal</div>
+        <div class="chip" data-val="clay render 3D cute chibi style" data-color="green">🏺 Clay Render</div>
+        <div class="chip" data-val="neon glow outline sticker dark background" data-color="red">🌟 Neon Glow</div>
+        <div class="chip" data-val="embossed leather texture premium sticker" data-color="yellow">🎭 Embossed</div>
+        <div class="chip" data-val="glitter sparkle gemstone jewel sticker" data-color="purple">💎 Glitter / Gem</div>
+      </div>
+    </div>
+
+    <!-- WARNA DOMINAN -->
+    <div class="card" id="card-warna">
+      <div class="section-label">
+        <span class="num">3</span>
+        <span class="label-text">Warna Dominan</span>
+      </div>
+      <div class="color-grid" id="color-grid">
+        <div class="color-swatch active" data-val="vibrant red and orange color palette" style="background: linear-gradient(135deg,#ff2d55,#ff6b35);" title="Merah-Oranye"></div>
+        <div class="color-swatch" data-val="electric blue and cyan color palette" style="background: linear-gradient(135deg,#007aff,#00e5ff);" title="Biru-Cyan"></div>
+        <div class="color-swatch" data-val="neon yellow and lime green color palette" style="background: linear-gradient(135deg,#ffd60a,#30d158);" title="Kuning-Hijau"></div>
+        <div class="color-swatch" data-val="purple and magenta color palette" style="background: linear-gradient(135deg,#bf5af2,#ff2d9d);" title="Ungu-Pink"></div>
+        <div class="color-swatch" data-val="pastel pink and baby blue color palette" style="background: linear-gradient(135deg,#ffb3c6,#bde0fe);" title="Pastel"></div>
+        <div class="color-swatch" data-val="gold and white luxurious color palette" style="background: linear-gradient(135deg,#ffd700,#fff);" title="Gold-Putih"></div>
+        <div class="color-swatch" data-val="forest green and earthy brown color palette" style="background: linear-gradient(135deg,#2d6a4f,#8b4513);" title="Hijau-Coklat"></div>
+        <div class="color-swatch" data-val="monochrome black and white minimal" style="background: linear-gradient(135deg,#fff,#666);" title="Hitam-Putih"></div>
+      </div>
+      <div style="margin-top: 16px;">
+        <input type="text" class="custom-input" id="custom-color" placeholder="Atau ketik warna custom, contoh: teal dan coral..." style="font-size: 13px; padding: 10px 14px;">
+      </div>
+    </div>
+
+    <!-- KUALITAS & DETAIL -->
+    <div class="card" id="card-detail">
+      <div class="section-label">
+        <span class="num">4</span>
+        <span class="label-text">Detail &amp; Resolusi</span>
+      </div>
+      <div style="margin-bottom: 16px;">
+        <div style="font-size: 12px; color: var(--gray); margin-bottom: 8px; font-weight: 600;">TINGKAT DETAIL</div>
+        <div class="chip-grid" id="chips-detail">
+          <div class="chip" data-val="simple minimal design" data-color="yellow">🎯 Simpel</div>
+          <div class="chip active" data-val="detailed intricate design" data-color="red">🔬 Detail</div>
+          <div class="chip" data-val="ultra hyperdetailed complex artwork" data-color="purple">🤯 Ultra Detail</div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 12px; color: var(--gray); margin-bottom: 8px; font-weight: 600;">LIGHTING</div>
+        <div class="chip-grid" id="chips-lighting">
+          <div class="chip active" data-val="studio lighting, clean white background" data-color="cyan">💡 Studio</div>
+          <div class="chip" data-val="dramatic cinematic lighting" data-color="red">🎬 Cinematic</div>
+          <div class="chip" data-val="backlit rim light glow effect" data-color="purple">🌟 Backlit</div>
+          <div class="chip" data-val="flat design minimal shadows" data-color="yellow">☀️ Flat</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UKURAN & FORMAT -->
+    <div class="card" id="card-format">
+      <div class="section-label">
+        <span class="num">5</span>
+        <span class="label-text">Format Stiker</span>
+      </div>
+      <div class="chip-grid" id="chips-format">
+        <div class="chip active" data-val="die-cut sticker, no background, PNG format" data-color="red">✂️ Die-Cut</div>
+        <div class="chip" data-val="portrait vertical sticker format 2:5 ratio" data-color="cyan">📏 Portrait Strip (2"×10")</div>
+        <div class="chip" data-val="square sticker format 1:1 ratio" data-color="yellow">◼ Square</div>
+        <div class="chip" data-val="circular round sticker format" data-color="purple">⬤ Circular</div>
+        <div class="chip" data-val="hexagonal sticker format" data-color="green">⬡ Hexagonal</div>
+      </div>
+    </div>
+
+    <!-- CUSTOM NOTES -->
+    <div class="card" id="card-custom">
+      <div class="section-label">
+        <span class="num">6</span>
+        <span class="label-text">Deskripsi Tambahan</span>
+      </div>
+      <textarea class="custom-input" id="custom-desc" rows="3" placeholder="Contoh: 'seorang samurai perempuan dengan bunga sakura merah dan pedang berkilau, ekspresi badass'..."></textarea>
+      <div style="font-size: 11px; color: var(--gray); margin-top: 8px;">
+        Deskripsikan karakter, objek, atau nuansa spesifik yang kamu inginkan.
+      </div>
+    </div>
+
+    <!-- GENERATE BUTTON -->
+    <div class="generate-section">
+      <button class="btn-generate" onclick="generatePrompt()">
+        ⚡ GENERATE PROMPT
+      </button>
+    </div>
+
+  </div>
+
+  <!-- OUTPUT PANEL -->
+  <div class="output-panel">
+
+    <!-- PROMPT OUTPUT -->
+    <div class="output-card">
+      <div class="output-header">
+        <div class="output-title">
+          PROMPT OUTPUT
+        </div>
+        <div class="platform-tabs">
+          <button class="platform-tab active" onclick="switchPlatform('midjourney', this)">Midjourney</button>
+          <button class="platform-tab" onclick="switchPlatform('sd', this)">Stable Diffusion</button>
+        </div>
+      </div>
+      <div class="prompt-box" id="prompt-output">
+        <span class="empty-state">Isi form di kiri dan klik Generate ⚡ untuk membuat prompt AI...</span>
+      </div>
+      <div class="output-actions">
+        <button class="btn btn-primary" onclick="copyPrompt()">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M4 4V2.5A1.5 1.5 0 015.5 1h6A1.5 1.5 0 0113 2.5v6A1.5 1.5 0 0111.5 10H10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          COPY PROMPT
+        </button>
+        <button class="btn btn-secondary" onclick="generatePrompt()" title="Regenerate">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7a6 6 0 1011.5-2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M10 2.5L12.5 4.5L10 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- NEGATIVE PROMPT -->
+    <div class="output-card">
+      <div class="output-header">
+        <div class="output-title">
+          NEGATIVE PROMPT
+          <span class="badge badge-sd">OPTIONAL</span>
+        </div>
+      </div>
+      <div class="prompt-box" id="neg-output" style="min-height: 80px;">
+        <span class="empty-state">Negative prompt akan muncul di sini...</span>
+      </div>
+      <div class="output-actions">
+        <button class="btn btn-secondary" onclick="copyNeg()" style="flex:1; justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M4 4V2.5A1.5 1.5 0 015.5 1h6A1.5 1.5 0 0113 2.5v6A1.5 1.5 0 0111.5 10H10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          COPY NEGATIVE
+        </button>
+      </div>
+    </div>
+
+    <!-- INSPIRASI STIKER -->
+    <div class="output-card">
+      <div class="output-header">
+        <div class="output-title">INSPIRASI STIKER 3D</div>
+      </div>
+      <div style="padding: 16px;">
+        <div class="inspo-grid" id="inspo-grid">
+          <!-- Generated by JS -->
+        </div>
+        <div style="font-size: 11px; color: var(--gray); text-align: center; margin-top: 12px; line-height: 1.5;">
+          Referensi visual style. Klik Generate untuk<br>refresh ide prompt.
+        </div>
+      </div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="tips-card">
+      <div class="tips-title">💡 Pro Tips</div>
+      <ul class="tips-list">
+        <li>Untuk Midjourney, tambahkan <strong style="color:var(--white)">--ar 2:5</strong> untuk format portrait strip.</li>
+        <li>Parameter <strong style="color:var(--white)">--style raw</strong> menghasilkan tekstur lebih realistis.</li>
+        <li>Gunakan <strong style="color:var(--white)">--no background, shadow</strong> agar stiker mudah di-cutout.</li>
+        <li>Semakin spesifik deskripsi, semakin baik hasilnya!</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8L6.5 11.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span id="toast-text">Disalin!</span>
+</div>
+
+<script>
+// === STATE ===
+let currentPlatform = 'midjourney';
+let currentPrompt = '';
+let currentNeg = '';
+
+// === CHIP SELECTION ===
+document.querySelectorAll('.chip-grid').forEach(grid => {
+  const isMulti = grid.id === 'chips-tema';
+  grid.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      if (isMulti) {
+        chip.classList.toggle('active');
+        const colorClass = chip.dataset.color ? chip.dataset.color + '-chip' : '';
+        if (chip.classList.contains('active')) {
+          chip.classList.add(colorClass);
+        } else {
+          chip.classList.remove(colorClass);
+        }
+      } else {
+        grid.querySelectorAll('.chip').forEach(c => {
+          c.classList.remove('active','red-chip','yellow-chip','cyan-chip','purple-chip','green-chip');
+        });
+        chip.classList.add('active');
+        const colorClass = chip.dataset.color ? chip.dataset.color + '-chip' : '';
+        chip.classList.add(colorClass);
+      }
+    });
+  });
+});
+
+// Apply initial color classes to active chips
+document.querySelectorAll('.chip.active').forEach(chip => {
+  const colorClass = chip.dataset.color ? chip.dataset.color + '-chip' : '';
+  chip.classList.add(colorClass);
+});
+
+// === COLOR SWATCHES ===
+document.querySelectorAll('.color-swatch').forEach(sw => {
+  sw.addEventListener('click', () => {
+    document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+    sw.classList.add('active');
+    document.getElementById('custom-color').value = '';
+  });
+});
+
+// === PLATFORM SWITCH ===
+function switchPlatform(p, btn) {
+  currentPlatform = p;
+  document.querySelectorAll('.platform-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  if (currentPrompt) renderPrompt(currentPrompt);
+}
+
+// === GENERATE PROMPT ===
+function generatePrompt() {
+  // Collect values
+  const temas = [...document.querySelectorAll('#chips-tema .chip.active')].map(c => c.dataset.val);
+  const gaya = document.querySelector('#chips-gaya .chip.active')?.dataset.val || 'puffy inflated sticker';
+  const colorSwatch = document.querySelector('.color-swatch.active')?.dataset.val || '';
+  const customColor = document.getElementById('custom-color').value.trim();
+  const warna = customColor ? customColor + ' color palette' : colorSwatch;
+  const detail = document.querySelector('#chips-detail .chip.active')?.dataset.val || 'detailed design';
+  const lighting = document.querySelector('#chips-lighting .chip.active')?.dataset.val || 'studio lighting';
+  const format = document.querySelector('#chips-format .chip.active')?.dataset.val || 'die-cut sticker';
+  const customDesc = document.getElementById('custom-desc').value.trim();
+
+  if (temas.length === 0) {
+    showToast('Pilih minimal 1 tema!', '#ff2d55');
+    return;
+  }
+
+  // Build prompt parts
+  const subjectParts = [];
+  if (customDesc) subjectParts.push(customDesc);
+  subjectParts.push(...temas);
+
+  const qualityTokens = [
+    '8K resolution', 'masterpiece', 'best quality',
+    'professional sticker design', 'crisp edges',
+    'vibrant colors', 'commercial product quality'
+  ];
+
+  // Shuffle quality tokens for variety
+  const shuffled = qualityTokens.sort(() => 0.5 - Math.random()).slice(0, 4);
+
+  if (currentPlatform === 'midjourney') {
+    const mjParams = getAspectParam(format);
+    const prompt = `${subjectParts.join(', ')}, ${gaya}, ${warna}, ${detail}, ${lighting}, ${shuffled.join(', ')}, white background, isolated object, no text ${mjParams}`;
+    currentPrompt = prompt;
+
+    // Negative doesn't apply to MJ same way
+    currentNeg = '';
+    renderPrompt(prompt);
+    document.getElementById('neg-output').innerHTML = '<span class="empty-state" style="font-size:12px">Midjourney menggunakan --no parameter, tidak perlu negative prompt terpisah.</span>';
+
+  } else {
+    const prompt = `(${subjectParts.join(', ')}:1.3), (${gaya}:1.2), ${warna}, ${detail}, ${lighting}, ${shuffled.join(', ')}, white background, isolated, product photography`;
+    const neg = 'ugly, blurry, low quality, distorted, deformed, jpeg artifacts, watermark, signature, text, background clutter, flat design, 2D, sketch, draft';
+    currentPrompt = prompt;
+    currentNeg = neg;
+    renderPrompt(prompt);
+    document.getElementById('neg-output').innerHTML = `<span class="tok-neg">${neg}</span>`;
+  }
+
+  // Refresh inspo
+  renderInspo(temas.join(' '), gaya);
+
+  // Animate button
+  const btn = document.querySelector('.btn-generate');
+  btn.textContent = '✅ PROMPT GENERATED!';
+  setTimeout(() => { btn.textContent = '⚡ GENERATE PROMPT'; }, 2000);
+}
+
+function getAspectParam(format) {
+  if (format.includes('2:5') || format.includes('portrait')) return '--ar 2:5 --style raw --no background shadow';
+  if (format.includes('1:1') || format.includes('square')) return '--ar 1:1 --style raw --no background shadow';
+  if (format.includes('circular')) return '--ar 1:1 --style raw --no background shadow';
+  return '--ar 1:1 --style raw --no background shadow text';
+}
+
+// === RENDER PROMPT WITH HIGHLIGHTING ===
+function renderPrompt(raw) {
+  // Simple token colorizer
+  const keywordsStyle = ['puffy','inflated','glossy','holographic','chrome','clay','neon','embossed','glitter','vinyl','sticker','3D'];
+  const keywordsQuality = ['8K','masterpiece','best quality','professional','crisp','vibrant','commercial'];
+  const keywordsTech = ['studio lighting','cinematic','backlit','flat design','white background','isolated'];
+  const keywordsParam = ['--ar','--style','--no','--v','(',')',' :1'];
+
+  let html = raw;
+
+  // Wrap params first (MJ params)
+  html = html.replace(/(--[\w:]+\s[\w:]+|--[\w]+)/g, '<span class="tok-param">$1</span>');
+
+  // Style tokens
+  keywordsStyle.forEach(k => {
+    html = html.replace(new RegExp(`\\b${k}\\b`, 'gi'), `<span class="tok-style">${k}</span>`);
+  });
+
+  // Quality tokens
+  keywordsQuality.forEach(k => {
+    html = html.replace(new RegExp(k, 'gi'), `<span class="tok-quality">${k}</span>`);
+  });
+
+  // Tech tokens
+  keywordsTech.forEach(k => {
+    html = html.replace(new RegExp(k, 'gi'), `<span class="tok-tech">${k}</span>`);
+  });
+
+  document.getElementById('prompt-output').innerHTML = html;
+}
+
+// === COPY ===
+function copyPrompt() {
+  if (!currentPrompt) { showToast('Generate prompt dulu!', '#ff2d55'); return; }
+  navigator.clipboard.writeText(currentPrompt).then(() => {
+    showToast('Prompt disalin! ✨', '#30d158');
+  }).catch(() => {
+    // Fallback
+    const ta = document.createElement('textarea');
+    ta.value = currentPrompt;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast('Prompt disalin! ✨', '#30d158');
+  });
+}
+
+function copyNeg() {
+  if (!currentNeg) { showToast('Generate prompt SD dulu!', '#ff2d55'); return; }
+  navigator.clipboard.writeText(currentNeg).then(() => {
+    showToast('Negative prompt disalin!', '#30d158');
+  });
+}
+
+// === TOAST ===
+function showToast(msg, color) {
+  const t = document.getElementById('toast');
+  const txt = document.getElementById('toast-text');
+  t.style.background = color || '#30d158';
+  t.style.color = color === '#ff2d55' ? '#fff' : '#000';
+  txt.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+// === INSPO STICKERS (SVG Placeholders with distinct styles) ===
+const inspoThemes = [
+  {
+    label: 'ANIME GIRL',
+    colors: ['#ff2d55','#bf5af2','#ff9ff3'],
+    shape: 'character',
+  },
+  {
+    label: 'DRAGON',
+    colors: ['#00e5ff','#007aff','#030038'],
+    shape: 'creature',
+  },
+  {
+    label: 'MOUNT BROMO',
+    colors: ['#ff6b35','#ffd60a','#2d6a4f'],
+    shape: 'landscape',
+  },
+  {
+    label: 'KAWAII RAMEN',
+    colors: ['#ff9ff3','#ffd60a','#fff'],
+    shape: 'food',
+  },
+  {
+    label: 'ASTRO CAT',
+    colors: ['#bf5af2','#00e5ff','#0d0d0f'],
+    shape: 'creature',
+  },
+  {
+    label: 'BATIK',
+    colors: ['#c0392b','#f39c12','#1a1a2e'],
+    shape: 'abstract',
+  },
+];
+
+function renderInspo(tema, gaya) {
+  const grid = document.getElementById('inspo-grid');
+
+  // Pick 6 random themes, shuffle based on selection
+  const picked = [...inspoThemes].sort(() => 0.5 - Math.random());
+
+  grid.innerHTML = picked.map((item, i) => {
+    const [c1, c2, c3] = item.colors;
+    let svgContent = '';
+
+    if (item.shape === 'character') {
+      svgContent = `
+        <defs><radialGradient id="rg${i}" cx="50%" cy="40%" r="55%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></radialGradient></defs>
+        <ellipse cx="50" cy="90" rx="38" ry="22" fill="${c2}" opacity="0.3"/>
+        <rect x="32" y="55" width="36" height="40" rx="10" fill="url(#rg${i})"/>
+        <circle cx="50" cy="42" r="20" fill="url(#rg${i})"/>
+        <circle cx="43" cy="40" r="3" fill="#fff"/>
+        <circle cx="57" cy="40" r="3" fill="#fff"/>
+        <circle cx="43" cy="40" r="1.5" fill="#222"/>
+        <circle cx="57" cy="40" r="1.5" fill="#222"/>
+        <path d="M44 48 Q50 53 56 48" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <rect x="30" y="56" width="10" height="22" rx="5" fill="${c1}" opacity="0.7"/>
+        <rect x="60" y="56" width="10" height="22" rx="5" fill="${c1}" opacity="0.7"/>
+        <rect x="36" y="80" width="12" height="16" rx="5" fill="${c1}"/>
+        <rect x="52" y="80" width="12" height="16" rx="5" fill="${c1}"/>
+      `;
+    } else if (item.shape === 'creature') {
+      svgContent = `
+        <defs><radialGradient id="rg${i}" cx="40%" cy="35%" r="60%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></radialGradient></defs>
+        <ellipse cx="50" cy="90" rx="35" ry="12" fill="${c2}" opacity="0.2"/>
+        <path d="M15 70 Q30 20 50 25 Q70 20 85 70 Q70 85 50 90 Q30 85 15 70Z" fill="url(#rg${i})"/>
+        <polygon points="35,25 25,5 40,20" fill="${c1}"/>
+        <polygon points="65,25 75,5 60,20" fill="${c1}"/>
+        <ellipse cx="38" cy="45" rx="7" ry="8" fill="#fff"/>
+        <ellipse cx="62" cy="45" rx="7" ry="8" fill="#fff"/>
+        <circle cx="38" cy="47" r="4" fill="${c3}"/>
+        <circle cx="62" cy="47" r="4" fill="${c3}"/>
+        <path d="M35 62 Q50 70 65 62" stroke="${c1}" stroke-width="2" fill="none"/>
+        <line x1="25" y1="58" x2="10" y2="52" stroke="${c1}" stroke-width="1.5"/>
+        <line x1="75" y1="58" x2="90" y2="52" stroke="${c1}" stroke-width="1.5"/>
+      `;
+    } else if (item.shape === 'landscape') {
+      svgContent = `
+        <defs>
+          <linearGradient id="sky${i}" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="${c2}"/><stop offset="100%" stop-color="${c1}"/></linearGradient>
+          <linearGradient id="mtn${i}" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="${c3}"/><stop offset="100%" stop-color="${c2}"/></linearGradient>
+        </defs>
+        <rect width="100" height="100" fill="url(#sky${i})" rx="8"/>
+        <circle cx="50" cy="22" r="10" fill="${c2}" opacity="0.7"/>
+        <path d="M50 10 Q55 18 60 30" stroke="#fff" stroke-width="1" opacity="0.5"/>
+        <polygon points="50,20 75,75 25,75" fill="url(#mtn${i})"/>
+        <polygon points="20,40 45,75 5,75" fill="${c3}" opacity="0.8"/>
+        <polygon points="80,45 100,75 60,75" fill="${c3}" opacity="0.8"/>
+        <rect x="0" y="75" width="100" height="25" rx="3" fill="${c3}"/>
+        <rect x="0" y="80" width="100" height="20" fill="${c1}" opacity="0.4"/>
+      `;
+    } else if (item.shape === 'food') {
+      svgContent = `
+        <defs><radialGradient id="bg${i}" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="${c3}"/><stop offset="100%" stop-color="${c2}"/></radialGradient></defs>
+        <circle cx="50" cy="55" r="40" fill="url(#bg${i})"/>
+        <ellipse cx="50" cy="55" rx="34" ry="28" fill="${c1}" opacity="0.9"/>
+        <ellipse cx="50" cy="50" rx="30" ry="18" fill="#fff" opacity="0.3"/>
+        <circle cx="38" cy="50" r="6" fill="${c2}"/>
+        <circle cx="52" cy="48" r="5" fill="${c1}"/>
+        <circle cx="62" cy="52" r="4" fill="${c2}" opacity="0.8"/>
+        <rect x="35" y="70" width="30" height="15" rx="4" fill="${c2}"/>
+        <path d="M20 35 Q50 15 80 35" stroke="${c1}" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="36" cy="30" r="5" fill="${c1}"/>
+        <circle cx="50" cy="22" r="5" fill="${c2}"/>
+        <circle cx="64" cy="30" r="5" fill="${c1}"/>
+      `;
+    } else if (item.shape === 'abstract') {
+      svgContent = `
+        <defs>
+          <linearGradient id="ab${i}" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="${c1}"/>
+            <stop offset="50%" stop-color="${c2}"/>
+            <stop offset="100%" stop-color="${c3}"/>
+          </linearGradient>
+        </defs>
+        <rect width="100" height="100" fill="${c3}" rx="10"/>
+        <circle cx="50" cy="50" r="38" fill="url(#ab${i})" opacity="0.85"/>
+        <path d="M25 50 Q38 25 50 50 Q62 75 75 50" stroke="#fff" stroke-width="2" fill="none" opacity="0.7"/>
+        <circle cx="30" cy="35" r="8" fill="#fff" opacity="0.15"/>
+        <circle cx="70" cy="65" r="10" fill="#fff" opacity="0.1"/>
+        <path d="M20 20 L80 80" stroke="#fff" stroke-width="1" opacity="0.2"/>
+        <path d="M80 20 L20 80" stroke="#fff" stroke-width="1" opacity="0.2"/>
+        <circle cx="50" cy="50" r="15" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.4"/>
+        <circle cx="50" cy="50" r="5" fill="#fff" opacity="0.6"/>
+      `;
+    } else {
+      // generic
+      svgContent = `
+        <defs><radialGradient id="gen${i}" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></radialGradient></defs>
+        <rect width="100" height="100" rx="12" fill="url(#gen${i})"/>
+        <circle cx="50" cy="45" r="28" fill="#fff" opacity="0.15"/>
+        <circle cx="50" cy="45" r="18" fill="#fff" opacity="0.2"/>
+        <circle cx="50" cy="45" r="10" fill="#fff" opacity="0.5"/>
+      `;
+    }
+
+    return `
+      <div class="inspo-item" title="${item.label}">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          ${svgContent}
+        </svg>
+        <div class="inspo-label">${item.label}</div>
+      </div>
+    `;
+  }).join('');
+}
+
+// Initial render
+renderInspo('anime', 'puffy');
+
+// === TWEAKS PANEL (optional toggle) ===
+window.addEventListener('message', (e) => {
+  if (e.data?.type === '__activate_edit_mode') showTweaks();
+  if (e.data?.type === '__deactivate_edit_mode') hideTweaks();
+});
+window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+
+function showTweaks() {
+  const p = document.getElementById('tweaks-panel');
+  if (p) p.style.display = 'block';
+}
+function hideTweaks() {
+  const p = document.getElementById('tweaks-panel');
+  if (p) p.style.display = 'none';
+}
+</script>
+
+<!-- SIMPLE TWEAKS PANEL -->
+<div id="tweaks-panel" style="display:none; position:fixed; bottom:24px; right:24px; z-index:1000; background:#1e1e24; border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:20px; width:260px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);">
+  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px;">
+    <div style="font-size:11px; font-weight:700; letter-spacing:2px; color:#8e8e93;">TWEAKS</div>
+    <button onclick="document.getElementById('tweaks-panel').style.display='none'; window.parent.postMessage({type:'__edit_mode_dismissed'},'*')" style="background:none;border:none;color:#8e8e93;cursor:pointer;font-size:18px;line-height:1;">×</button>
+  </div>
+  <div style="display:flex; flex-direction:column; gap:16px;">
+    <div>
+      <div style="font-size:11px; color:#8e8e93; margin-bottom:8px; letter-spacing:1px;">ACCENT COLOR</div>
+      <div style="display:flex; gap:8px;">
+        <div onclick="setAccent('#ff2d55')" style="width:28px;height:28px;border-radius:50%;background:#ff2d55;cursor:pointer;border:2px solid transparent;" title="Red"></div>
+        <div onclick="setAccent('#00e5ff')" style="width:28px;height:28px;border-radius:50%;background:#00e5ff;cursor:pointer;" title="Cyan"></div>
+        <div onclick="setAccent('#ffd60a')" style="width:28px;height:28px;border-radius:50%;background:#ffd60a;cursor:pointer;" title="Yellow"></div>
+        <div onclick="setAccent('#bf5af2')" style="width:28px;height:28px;border-radius:50%;background:#bf5af2;cursor:pointer;" title="Purple"></div>
+        <div onclick="setAccent('#30d158')" style="width:28px;height:28px;border-radius:50%;background:#30d158;cursor:pointer;" title="Green"></div>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:11px; color:#8e8e93; margin-bottom:6px; letter-spacing:1px;">BACKGROUND</div>
+      <div style="display:flex; gap:8px;">
+        <div onclick="setBg('#0d0d0f','#161619','#1e1e24')" style="padding:6px 12px;background:#0d0d0f;border:1px solid rgba(255,255,255,0.15);border-radius:6px;font-size:11px;font-weight:700;color:#fff;cursor:pointer;">Dark</div>
+        <div onclick="setBg('#f5f5f7','#ffffff','#f0f0f5')" style="padding:6px 12px;background:#f5f5f7;border:1px solid rgba(0,0,0,0.1);border-radius:6px;font-size:11px;font-weight:700;color:#111;cursor:pointer;">Light</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function setAccent(color) {
+  document.documentElement.style.setProperty('--red', color);
+}
+function setBg(bg, bg2, bg3) {
+  document.documentElement.style.setProperty('--bg', bg);
+  document.documentElement.style.setProperty('--bg2', bg2);
+  document.documentElement.style.setProperty('--bg3', bg3);
+  const isLight = bg !== '#0d0d0f';
+  document.documentElement.style.setProperty('--white', isLight ? '#111' : '#f5f5f7');
+  document.documentElement.style.setProperty('--border', isLight ? 'rgba(0,0,0,0.1)' : 'rgba(255,255,255,0.08)');
+}
+</script>
+
+</body>
+</html>
